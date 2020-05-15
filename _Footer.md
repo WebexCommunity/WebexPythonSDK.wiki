@@ -1,0 +1,1 @@
+The `webexteamssdk` end-user documentation, including a [Quick Start](https://webexteamssdk.readthedocs.io/en/latest/user/quickstart.html) tutorial and complete [SDK API Docs](https://webexteamssdk.readthedocs.io/en/latest/user/api.html) are available on the [Read the Docs](https://webexteamssdk.readthedocs.io/en/latest/) site.
