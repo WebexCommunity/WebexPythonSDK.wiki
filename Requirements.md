@@ -14,7 +14,7 @@
 
 In priority order, the following non-functional requirements represent *goals* and guiding principles for the library.
 
-## Security
+### Security
 
 * The library code should not expose confidential information (e.g., access tokens, Personally Identifiable Information (PII)) through logging, exceptions, or console output.  A user's code may choose to do so, but the library should not.
 
