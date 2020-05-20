@@ -7,8 +7,8 @@
 ## v2.x
 
 * Python v3 only; remove legacy Python v2 compatibility code
-* Add type hints, simplify docstrings, and update Sphinx
 * Provide synchronous and asynchronous API interfaces
+* Add type hints, simplify docstrings, and update Sphinx
 * Evaluate refactoring data models to leverage Pydantic base models
 * Design patterns evolution
 
